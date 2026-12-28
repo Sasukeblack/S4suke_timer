@@ -40,8 +40,9 @@ Zero external dependencies — pure Python 3 stdlib.
 ## Installation
 
 ```bash
-mkdir S4suke_timer
-cd /home/whatever/whatever/whatever/S4suke_timer
+git clone https://github.com/Sasukeblack/S4suke_timer.git
+cd S4suke_timer
+chmod +x install.sh
 ./install.sh
 ```
 
