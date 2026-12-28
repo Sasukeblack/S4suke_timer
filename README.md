@@ -11,7 +11,8 @@
 ```
 
 Open-source CLI speedcubing timer made by **Neal Goko (`@sasukeblack`)**.  
-Licensed under the **GNU General Public License v3.0**.  
+Licensed under the **GNU General Public License v3.0**.
+Enjoy my first project :) - sasukeblack
 `copyright (C) 2026 Neal Goko/ sasukeblack`
 
 Zero external dependencies — pure Python 3 stdlib.
