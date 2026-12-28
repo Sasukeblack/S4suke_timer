@@ -1,4 +1,4 @@
-# S4suke_timer
+# S4suke_timer v.0.1.0
 
 ```text
       .-------.      ____  _  _              _          
